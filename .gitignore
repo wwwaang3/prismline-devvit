@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-pages/
+.devvit/
+.env
+.env.*
+*.log
+.DS_Store
+coverage/
+scratch/
+*.tsbuildinfo
